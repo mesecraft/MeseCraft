@@ -78,7 +78,8 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 
 ## Still open
 
+- `mesecraft_mobs`: 20 models by 22i (listed in `credits.txt`), including the salmon, recreate Minecraft's mob shapes. They are licensed GPLv3, but ContentDB staff have said that models copied by hand from Minecraft's would be infringement. Only the salmon's texture was replaced; its model is unchanged since June 2023.
 - `mobs_npc`: the igor skins come with TenPlus1's MIT-licensed mod, but it doesn't say who drew them. `mobs_igor3.png` carries the signature "h3L".
 - `menu/theme.ogg`: the license comes from the file's tags. The composer's own release page hasn't been checked.
 
-Models in the other mods ship with those mods and are covered by their licenses. Mineclonia's and 22i's models recreate Minecraft's mob shapes; they are licensed GPLv3 and Mineclonia ships them on ContentDB.
+Models in the other mods ship with those mods and are covered by their licenses. Mineclonia's and 22i's models recreate Minecraft's mob shapes; they are licensed GPLv3 and Mineclonia ships them on ContentDB, but that doesn't settle whether the shapes may be copied (see above).
