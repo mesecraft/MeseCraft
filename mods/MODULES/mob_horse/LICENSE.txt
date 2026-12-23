@@ -3,3 +3,8 @@ mob_horse by TenPlus1 (https://codeberg.org/tenplus1/mob_horse).
 License, as published on ContentDB (TenPlus1/mob_horse):
 - Code: MIT
 - Media: CC BY 3.0
+
+The seventeen sounds/mobs_animal_horse_*.ogg files are by Alecia Shepherd
+(Sn0wShepherd), who is named in the files' tags. She made them as an add-on
+to her SnowSong sound pack, which she released under CC BY-SA 4.0:
+https://opengameart.org/node/97974

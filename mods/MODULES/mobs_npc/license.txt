@@ -19,3 +19,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+Media
+-----
+
+textures/mobs_npc*.png, mobs_trader*.png and mobs_igor*.png are original art
+for MeseCraft, drawn by utils/skingen/villagers.py and licensed AGPLv3 like the
+rest of the game.
+
+models/mobs_character.b3d is based on Minetest Game's character model
+(CC BY-SA 3.0). textures/gui_arrow_blank.png is by TenPlus1 (MIT).
