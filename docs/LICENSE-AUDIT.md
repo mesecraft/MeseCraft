@@ -15,6 +15,8 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 
 - **Models:** every mob model was compared with the models in MineClone2, Mineclonia, 22i's amc, TenPlus1's mobs, D00Med's, ElCeejo's and blert2112's mods, to trace its source. Each was also compared box by box with Minecraft's own mob geometry from Mojang's bedrock-samples. The test was calibrated on Mineclonia's cow, pig, wolf and polar bear, which score as Minecraft-shaped, and on models known not to be from Minecraft.
 
+**Third pass (23 December 2026):** the scans above only compared against Minecraft and DOOM, so most of the remaining textures were looked at by eye for characters and logos from elsewhere. Minetest Game, dfcaverns, sign lettering and duplicates were left out of this pass.
+
 **Limits:** this can't detect copies that were redrawn by hand, sounds that were pitch-shifted, or assets taken from other games. The model check only catches box models built from Minecraft's shapes.
 
 ## Fixed
@@ -59,6 +61,11 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 | `mesecraft_mobs`: clownfish, deer and crocodile egg models | No recorded source. They didn't match Minecraft's geometry or any mod checked, but couldn't be credited | Replaced with new models built by `utils/models/mobs.py`, together with new textures (the deer, 13 clownfish colours after real anemonefish, the egg and its icon). The new models were checked against Minecraft's mob geometry and match nothing |
 | `drawers`: controller top, side and front textures | The top looked like Minecraft's smooth stone, and the side and front were drawn on the same stone. Credited to Justin Aquadro (MIT) from Storage Drawers, a Minecraft mod | Redrawn as a steel panel by `utils/skingen/items.py` |
 | Credit fixes | | `mesecraft_bucket` credits ElementW for the bucket textures; `mesecraft_beds` credits the Blender Foundation (CC BY 3.0) for `bouncy.ogg`; SnowSong credits for toolranks and mob_horse sounds; stale credits for replaced sounds and skins removed from the code |
+| `paintings`: all 15 paintings | Credited as CC0 from Stunt Rally, but four showed Pepe the Frog, and others Pikachu, Grumpy Cat and the Doge meme. The credit couldn't be trusted for the rest | Redrawn by `utils/skingen/paintings.py` |
+| `awards`: `awards_mushroom_lover.png` | Nintendo's Mario | Redrawn as a basket of mushrooms by `utils/skingen/paintings.py` |
+| `mesecraft_bedrock`: texture | The README said "Copyright 2021 by StarNinjas, all rights reserved" | Redrawn by `utils/skingen/paintings.py` |
+| `menu/icon.png` and the mese crystal item | Looked like the Ethereum logo in yellow | Both now use Minetest Game's mese crystal by VanessaE (CC BY-SA 3.0) |
+| `menu/theme.ogg` and AI-made assets | The music wasn't credited; the AI credit was only in the README | Listed in `LICENSE-media.md` |
 
 **Not problems:**
 - Similarities in Minetest Game's rails, TNT, steel trapdoor and footsteps: that is Minetest Game's own art.
@@ -71,6 +78,7 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 
 ## Still open
 
-Nothing known.
+- `mobs_npc`: the igor skins come with TenPlus1's MIT-licensed mod, but it doesn't say who drew them. `mobs_igor3.png` carries the signature "h3L".
+- `menu/theme.ogg`: the license comes from the file's tags. The composer's own release page hasn't been checked.
 
 Models in the other mods ship with those mods and are covered by their licenses. Mineclonia's and 22i's models recreate Minecraft's mob shapes; they are licensed GPLv3 and Mineclonia ships them on ContentDB.

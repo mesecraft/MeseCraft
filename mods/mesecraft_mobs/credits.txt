@@ -58,8 +58,6 @@ Repainted for MeseCraft by utils/skingen/repaint.py (AGPLv3 with the game), beca
 original sources couldn't be traced: the bat and demon eye textures. The repaint keeps only the layout each model's UV map needs. The
 skeleton fighter's sword and the skeleton archer's bow were redrawn from scratch.
 
-The bat model's source is not recorded.
-
 
 MODELS
 ------
