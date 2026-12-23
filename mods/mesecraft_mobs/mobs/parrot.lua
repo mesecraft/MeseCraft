@@ -12,9 +12,9 @@ mobs:register_mob("mesecraft_mobs:parrot", {
 	hp_max = 6,
 	collisionbox = {-0.25, -0.01, -0.25, 0.25, 0.89, 0.25},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_parrot.b3d",
+	mesh = "mesecraft_mobs_parrot.b3d", -- built by utils/models/animals.py
 	textures = {{"mesecraft_mobs_parrot_blue.png"},{"mesecraft_mobs_parrot_green.png"},{"mesecraft_mobs_parrot_grey.png"},{"mesecraft_mobs_parrot_red_blue.png"},{"mesecraft_mobs_parrot_yellow_blue.png"}},
-	visual_size = {x=3, y=3},
+	visual_size = {x = 0.8, y = 0.8},
 	walk_velocity = 4,
 	run_velocity = 6,
 	drops = {
@@ -23,17 +23,10 @@ mobs:register_mob("mesecraft_mobs:parrot", {
 		min = 0,
 		max = 2,},
 	},
-    	animation = {
-		stand_speed = 40,
-		walk_speed = 40,
-		stand_start = 60,
-		stand_end = 80,
-		walk_start = 60,
-		walk_end = 80,
-		--run_start = 0,
-		--run_end = 20,
-		--fly_start = 30,
-		--fly_end = 45,
+	animation = {
+		stand_start = 0, stand_end = 80, stand_speed = 50,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
 	},
 	water_damage = 0,
 	lava_damage = 4,

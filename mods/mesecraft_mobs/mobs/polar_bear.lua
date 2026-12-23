@@ -8,11 +8,11 @@ mobs:register_mob("mesecraft_mobs:polar_bear", {
 	hp_max = 50,
 	collisionbox = {-0.7, -0.01, -0.7, 0.7, 1.39, 0.7},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_polarbear.b3d",
+	mesh = "mesecraft_mobs_polarbear.b3d", -- built by utils/models/animals.py
 	textures = {
 		{"mesecraft_mobs_polarbear.png"},
 	},
-	visual_size = {x=3.0, y=3.0},
+	visual_size = {x = 1, y = 1},
 	makes_footstep_sound = true,
 	damage = 7,
 	reach = 2,
@@ -37,10 +37,9 @@ mobs:register_mob("mesecraft_mobs:polar_bear", {
 		distance = 16,
 	},
 	animation = {
-		speed_normal = 25,		speed_run = 50,
-		stand_start = 0,		stand_end = 0,
-		walk_start = 0,		walk_end = 40,
-		run_start = 0,		run_end = 40,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
 	},
 
 	view_range = 16,

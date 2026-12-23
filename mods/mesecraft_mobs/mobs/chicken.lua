@@ -8,11 +8,11 @@ mobs:register_mob("mesecraft_mobs:chicken", {
         jump = false,
         floats = 1,
         visual = "mesh",
-        mesh = "mesecraft_mobs_chicken.b3d",
+        mesh = "mesecraft_mobs_chicken.b3d", -- built by utils/models/animals.py
         textures = {
                 {"mesecraft_mobs_chicken.png"},
         },
-        visual_size = {x=2.2, y=2.2},
+        visual_size = {x = 0.6, y = 0.6},
 
         makes_footstep_sound = true,
         walk_velocity = 1,
@@ -33,10 +33,9 @@ mobs:register_mob("mesecraft_mobs:chicken", {
                 distance = 16,
         },
         animation = {
-                stand_speed = 25, walk_speed = 25, run_speed = 50,
-                stand_start = 0,                stand_end = 0,
-                walk_start = 0,         walk_end = 40,
-                run_start = 0,          run_end = 40,
+                stand_start = 0, stand_end = 80, stand_speed = 20,
+                walk_start = 90, walk_end = 130, walk_speed = 30,
+                run_start = 140, run_end = 160, run_speed = 40,
         },
 
         follow = {"farming:seed_wheat", "farming:seed_cotton"},

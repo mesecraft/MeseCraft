@@ -1,5 +1,4 @@
 -- DEMON EYE by FreeGamers.org
--- model by mobs_mc.
 -- sounds from freedoom.
 -- inspired by terraria.
 
@@ -15,11 +14,11 @@ mobs:register_mob("mesecraft_mobs:demon_eye", {
    knock_back = true,
    collisionbox = {-0.25, 0.25, -0.25, 0.25, 1.25, 0.25},
    visual = "mesh",
-   mesh = "mesecraft_mobs_demon_eye.b3d",
+   mesh = "mesecraft_mobs_demon_eye.b3d", -- built by utils/models/animals.py
    textures = {
       {"mesecraft_mobs_demon_eye.png"},
    },
-   visual_size = {x=1.5, y=1.5},
+   visual_size = {x = 0.55, y = 0.55},
    makes_footstep_sound = false,
    walk_velocity = 1,
    run_velocity = 2,
@@ -38,10 +37,9 @@ mobs:register_mob("mesecraft_mobs:demon_eye", {
         attack = "mesecraft_mobs_demon_eye_attack",
         },
    animation = {
-	stand_speed = 50, walk_speed = 50, run_speed = 50,
-	stand_start = 0,		stand_end = 40,
-	walk_start = 0,		walk_end = 40,
-	run_start = 0,		run_end = 40,
+      stand_start = 0, stand_end = 80, stand_speed = 20,
+      walk_start = 90, walk_end = 130, walk_speed = 30,
+      run_start = 140, run_end = 160, run_speed = 40,
    },
    do_custom = function(self) -- Add downward particles of blood.
                 local apos = self.object:get_pos()

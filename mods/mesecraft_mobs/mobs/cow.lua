@@ -5,12 +5,11 @@ mobs:register_mob("mesecraft_mobs:cow", {
 	hp_max = 10,
 	collisionbox = {-0.45, -0.01, -0.45, 0.45, 1.39, 0.45},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_cow.b3d",
-	textures = { {
-		"mesecraft_mobs_cow.png",
-		"transparent_pixel.png",
-	}, },
-	visual_size = {x=2.8, y=2.8},
+	mesh = "mesecraft_mobs_cow.b3d", -- built by utils/models/animals.py
+	textures = {
+		{"mesecraft_mobs_cow.png"},
+	},
+	visual_size = {x = 1, y = 1},
 	makes_footstep_sound = true,
 	walk_velocity = 1,
 	drops = {
@@ -29,10 +28,9 @@ mobs:register_mob("mesecraft_mobs:cow", {
 		distance = 16,
 	},
 	animation = {
-		stand_speed = 25, walk_speed = 25, run_speed = 50,
-		stand_start = 0,		stand_end = 0,
-		walk_start = 0,		walk_end = 40,
-		run_start = 0,		run_end = 40,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
 	},
 	follow = "farming:wheat",
         replace_rate = 10,

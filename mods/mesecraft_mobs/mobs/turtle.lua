@@ -1,9 +1,6 @@
 --###################
 --################### TURTLE
 --###################
--- from mobs_mc
---turtle moves on land from 0 to 80
---turtle swims 90 to 170
 -- drops seagrass
 -- TODO, drops, attributions, swim & land walk, coral&sea spawning.
 mobs:register_mob("mesecraft_mobs:turtle", {
@@ -16,29 +13,21 @@ mobs:register_mob("mesecraft_mobs:turtle", {
 	armor = 100,
 	collisionbox = {-0.35, -0.01, -0.35, 0.35, 1, 0.35},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_turtle.b3d",
+	mesh = "mesecraft_mobs_turtle.b3d", -- built by utils/models/animals.py
 	textures = {
 		{"mesecraft_mobs_turtle.png"},
 	},
-	visual_size = {x=3, y=3},
+	visual_size = {x = 1, y = 1},
 	walk_velocity = 0.6,
 	run_velocity = 2,
 	jump = false,
 	fly = true,
 	fly_in = "default:water_source",
 	animation = {
-	        stand_speed = 25,
-	        walk_speed = 25,
-		run_speed = 50,
-		fly_speed = 25,
-		stand_start = 0,
-	        stand_end = 0,
-		walk_start = 0,
-	        walk_end = 80,
-		run_start = 0,
-	        run_end = 80,
-		fly_start = 90,
-		fly_end = 170,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 20,
+		run_start = 140, run_end = 160, run_speed = 40,
+		fly_start = 90, fly_end = 130, fly_speed = 20,
 	},
 })
 -- Register spawning parameters.

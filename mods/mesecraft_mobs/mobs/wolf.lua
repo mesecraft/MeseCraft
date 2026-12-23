@@ -8,11 +8,11 @@ mobs:register_mob("mesecraft_mobs:wolf", {
 	group_attack = true,
 	collisionbox = {-0.3, -0.01, -0.3, 0.3, 0.84, 0.3},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_wolf.b3d",
+	mesh = "mesecraft_mobs_wolf.b3d", -- built by utils/models/animals.py
 	textures = {
 		{"mesecraft_mobs_wolf.png"},
 	},
-	visual_size = {x=3, y=3},
+	visual_size = {x = 1, y = 1},
 	makes_footstep_sound = true,
 	sounds = {
 		random = "mesecraft_mobs_wolf_random",
@@ -59,10 +59,9 @@ mobs:register_mob("mesecraft_mobs:wolf", {
 		end
 	end,
 	animation = {
-		speed_normal = 50,		speed_run = 100,
-		stand_start = 40,		stand_end = 45,
-		walk_start = 0,		walk_end = 40,
-		run_start = 0,		run_end = 40,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 40,
+		run_start = 140, run_end = 160, run_speed = 50,
 	},
 	jump = true,
 	attacks_monsters = true,
@@ -100,11 +99,11 @@ mobs:register_mob("mesecraft_mobs:dog", {
         group_attack = true,
         collisionbox = {-0.3, -0.01, -0.3, 0.3, 0.84, 0.3},
         visual = "mesh",
-        mesh = "mesecraft_mobs_wolf.b3d",
+        mesh = "mesecraft_mobs_wolf.b3d", -- built by utils/models/animals.py
 	textures = {
 		{"mesecraft_mobs_wolf_tame.png^(mesecraft_mobs_wolf_collar.png^[colorize:#0000BB:192)"},
         },
-        visual_size = {x=3, y=3},
+        visual_size = {x = 1, y = 1},
         makes_footstep_sound = true,
         sounds = {
                 random = "mesecraft_mobs_wolf_random",
@@ -130,10 +129,9 @@ mobs:register_mob("mesecraft_mobs:dog", {
         follow = {"mesecraft_mobs:bone", "mesecraft_mobs:rotten_flesh", "group:food_meat", "group:food_meat_raw", "group:food_chicken", "group:food_chicken_raw", "group:food_fish", "group:food_fish_raw"},
 	owner_loyal = true,
         animation = {
-                speed_normal = 50,              speed_run = 100,
-                stand_start = 40,               stand_end = 45,
-                walk_start = 0,         walk_end = 40,
-                run_start = 0,          run_end = 40,
+                stand_start = 0, stand_end = 80, stand_speed = 20,
+                walk_start = 90, walk_end = 130, walk_speed = 40,
+                run_start = 140, run_end = 160, run_speed = 50,
         },
         jump = true,
         attacks_monsters = true,

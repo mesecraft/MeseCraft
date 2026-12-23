@@ -42,7 +42,7 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 | `radioactive_gas` | No license upstream (Pandorabox) | Rewritten for MeseCraft with a new texture (AGPLv3) |
 | `fruit_tools`: `melon_slice.png` | Minecraft's melon slice, mirrored | Removed. The thrown melon uses Farming Redo's melon slice |
 | `mesecraft_torch`: `mesecraft_torch_coal_powder.png` | Minecraft's gunpowder outline, darkened | Redrawn by `utils/skingen/items.py` |
-| `mesecraft_mobs`: bat, sheep, deer, clownfish and demon eye textures; skeleton sword and bow | No traceable source. The bat and sheep were wrongly credited to Mineclonia | Repainted by `utils/skingen/repaint.py`, which keeps only the UV layout; sword and bow redrawn. The deer and clownfish were later replaced with new models and textures (below) |
+| `mesecraft_mobs`: bat, sheep, deer, clownfish and demon eye textures; skeleton sword and bow | No traceable source. The bat and sheep were wrongly credited to Mineclonia | Repainted, and later all replaced with new models and textures (below) |
 | `mesecraft_christmas`: 7 mob skins and 8 costumes | Uncredited skins from skin sites; the orange parka copied Kenny from South Park | Redrawn by `utils/skingen/holiday.py` |
 | `mesecraft_halloween`: 9 mob skins; wizard, forest spirit and killer costumes | Uncredited skins; costumes copied Harry Potter, Totoro and Michael Myers | Redrawn by `utils/skingen/holiday.py`. The other costumes are GreenXenith's (MIT), now credited |
 | `mesecraft_christmas`: reindeer, garlands, candy cane and other items | Not credited | Credited to GreenXenith's christmas_decor (MIT) |
@@ -66,6 +66,7 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 | `mesecraft_bedrock`: texture | The README said "Copyright 2021 by StarNinjas, all rights reserved" | Redrawn by `utils/skingen/paintings.py` |
 | `menu/icon.png` and the mese crystal item | Looked like the Ethereum logo in yellow | Both now use Minetest Game's mese crystal by VanessaE (CC BY-SA 3.0) |
 | `menu/theme.ogg` and AI-made assets | The music wasn't credited; the AI credit was only in the README | Listed in `LICENSE-media.md` |
+| `mesecraft_mobs`: 20 mob models (salmon, cod, snapper, dolphin, turtle, cow, pig, sheep, chicken, rabbit, wolf, cat, polar bear, parrot, bat, spider, demon eye, snowman and both skeletons) | GPLv3 models by 22i that recreate Minecraft's mob shapes box by box. ContentDB staff have said that models copied by hand from Minecraft's would be infringement | Replaced with original models and textures built by `utils/models/animals.py`. This also replaces every Mineclonia mob texture and the earlier repaints. The new models were compared with Minecraft's mob geometry (texture layout, box sizes and positions) and the textures with Minecraft's; nothing matches |
 
 **Not problems:**
 - Similarities in Minetest Game's rails, TNT, steel trapdoor and footsteps: that is Minetest Game's own art.
@@ -78,8 +79,7 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 
 ## Still open
 
-- `mesecraft_mobs`: 20 models by 22i (listed in `credits.txt`), including the salmon, recreate Minecraft's mob shapes. They are licensed GPLv3, but ContentDB staff have said that models copied by hand from Minecraft's would be infringement. Only the salmon's texture was replaced; its model is unchanged since June 2023.
 - `mobs_npc`: the igor skins come with TenPlus1's MIT-licensed mod, but it doesn't say who drew them. `mobs_igor3.png` carries the signature "h3L".
 - `menu/theme.ogg`: the license comes from the file's tags. The composer's own release page hasn't been checked.
 
-Models in the other mods ship with those mods and are covered by their licenses. Mineclonia's and 22i's models recreate Minecraft's mob shapes; they are licensed GPLv3 and Mineclonia ships them on ContentDB, but that doesn't settle whether the shapes may be copied (see above).
+Models in the other mods ship with those mods and are covered by their licenses. 22i's and Mineclonia's mob models, which recreate Minecraft's shapes, are no longer in the game.

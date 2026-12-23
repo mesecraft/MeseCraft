@@ -6,13 +6,11 @@ mobs:register_mob("mesecraft_mobs:pig", {
 	hp_max = 10,
 	collisionbox = {-0.45, -0.01, -0.45, 0.45, 0.865, 0.45},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_pig.b3d",
-	textures = {{
-		"blank.png", -- baby
-		"mesecraft_mobs_pig.png", -- base
-		"blank.png", -- saddle
-	}},
-	visual_size = {x=2.5, y=2.5},
+	mesh = "mesecraft_mobs_pig.b3d", -- built by utils/models/animals.py
+	textures = {
+		{"mesecraft_mobs_pig.png"},
+	},
+	visual_size = {x = 1, y = 1},
 	makes_footstep_sound = true,
 	walk_velocity = 1,
 	run_velocity = 3,
@@ -32,15 +30,9 @@ mobs:register_mob("mesecraft_mobs:pig", {
 		distance = 16,
 	},
 	animation = {
-		stand_speed = 40,
-		walk_speed = 40,
-		run_speed = 50,
-		stand_start = 0,
-		stand_end = 0,
-		walk_start = 0,
-		walk_end = 40,
-		run_start = 0,
-		run_end = 40,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
 	},
 	follow = "default:apple",
 	view_range = 5,

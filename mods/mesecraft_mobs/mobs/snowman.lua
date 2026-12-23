@@ -1,4 +1,4 @@
---Snowman from mc_mobs by maikerumine
+-- Snowman
 -- TODO make egg craftable?, make water freeze into ice? maybe change him to NPC nonpassive
 
 local snow_trail_frequency = 0.5 -- Time in seconds for checking to add a new snow trail
@@ -45,9 +45,9 @@ mobs:register_mob("mesecraft_mobs:snowman", {
 	attacks_monsters = true,
 	collisionbox = {-0.35, -0.01, -0.35, 0.35, 1.89, 0.35},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_snowman.b3d",
+	mesh = "mesecraft_mobs_snowman.b3d", -- built by utils/models/animals.py
 	textures = {
-		{"mesecraft_mobs_snowman.png^transparent_pixel.png"},
+		{"mesecraft_mobs_snowman.png"},
 	},
 	drops = {
 	{ name = "default:snow", chance = 1, min = 0, max = 4 },
@@ -63,7 +63,7 @@ mobs:register_mob("mesecraft_mobs:snowman", {
 		        damage = "default_snow_footstep",
 		        death = "default_snow_footstep",
 	   },
-	visual_size = {x=3, y=3},
+	visual_size = {x = 1, y = 1},
 	walk_velocity = 0.6,
 	run_velocity = 2,
 	jump = true,
@@ -73,17 +73,10 @@ mobs:register_mob("mesecraft_mobs:snowman", {
 	shoot_interval = 2,
 	shoot_offset = 1,
 	animation = {
-		speed_normal = 25,
-		speed_run = 50,
-		stand_start = 20,
-		stand_end = 40,
-		walk_start = 0,
-		walk_end = 20,
-		run_start = 0,
-		run_end = 20,
-		die_start = 40,
-		die_end = 50,
-		die_loop = false,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
+		die_start = 170, die_end = 190, die_speed = 20, die_loop = false,
 	},
 	blood_amount = 0,
 	immune_to = {

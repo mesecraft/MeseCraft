@@ -1,8 +1,6 @@
 --###################
 --################### Snapper
 --###################
--- from mc mobs (tropicalfishB)
--- TODO: Drops, color textures.
 mobs:register_mob("mesecraft_mobs:snapper", {
 	type = "animal",
 	passive = true,
@@ -14,7 +12,7 @@ mobs:register_mob("mesecraft_mobs:snapper", {
 	armor = 200,
 	collisionbox = {-0.35, -0.01, -0.35, 0.35, 0.5, 0.35},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_snapper.b3d",
+	mesh = "mesecraft_mobs_snapper.b3d", -- built by utils/models/animals.py
     textures = {
         { "mesecraft_mobs_snapper_1.png"},
 	{ "mesecraft_mobs_snapper_2.png"},
@@ -23,7 +21,7 @@ mobs:register_mob("mesecraft_mobs:snapper", {
         { "mesecraft_mobs_snapper_5.png"},
         { "mesecraft_mobs_snapper_6.png"},
 	},
-	visual_size = {x=3, y=3},
+	visual_size = {x = 1, y = 1},
         drops = {
                {name = "mesecraft_mobs:snapper_raw", chance = 1, min = 1, max = 1},
                {name = "bonemeal:bonemeal", chance = 20, min = 1, max = 1},
@@ -39,15 +37,10 @@ mobs:register_mob("mesecraft_mobs:snapper", {
 	lava_damage = 10,
 	light_damage = 0,
 	animation = {
-	        stand_speed = 25,
-	        walk_speed = 25,
-		run_speed = 50,
-		stand_start = 0,
-	        stand_end = 20,
-		walk_start = 0,
-	        walk_end = 20,
-		run_start = 0,
-	        run_end = 20,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
+		die_start = 170, die_end = 190, die_speed = 20, die_loop = false,
 	},
 })
 -- Register spawning conditions. -- spawns in tropical and warm, near coral.
