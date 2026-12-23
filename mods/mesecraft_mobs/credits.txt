@@ -13,7 +13,7 @@ Mineclonia (mobs_mc and item mods), CC BY-SA 4.0
   Source: https://codeberg.org/mineclonia/mineclonia (mods/ENTITIES/mobs_mc/LICENSE-media.md)
   Mobs:
     mesecraft_mobs_cat_black.png, _cat_ocelot.png, _cat_red.png, _cat_siamese.png
-    mesecraft_mobs_chicken.png, _cow.png, _mooshroom.png, _mooshroom_red_mushroom.png
+    mesecraft_mobs_chicken.png, _cow.png
     mesecraft_mobs_pig.png, _polarbear.png, _snowman.png, _wolf.png, _wolf_tame.png
     mesecraft_mobs_rabbit_black.png, _brown.png, _caerbannog.png, _gold.png, _salt.png,
       _toast.png, _white.png, _white_splotched.png
