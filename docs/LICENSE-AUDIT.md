@@ -17,6 +17,8 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 
 **Third pass (23 December 2026):** the scans above only compared against Minecraft and DOOM, so most of the remaining textures were looked at by eye for characters and logos from elsewhere. Minetest Game, dfcaverns, sign lettering and duplicates were left out of this pass.
 
+**Fourth pass (23 December 2026):** the whole game was checked again for anything from outside Minecraft. All 4,177 image files were looked at on labelled contact sheets, with close-ups of anything that looked like a known character, logo or photo. The 113 mob sounds credited to Freedoom were compared by waveform with Freedoom 0.13.0's own sounds, and all matched. Author tags inside the sound files were compared with each mod's credits. The 1,529 names and descriptions shown in game were read for other works' names. This pass relies on recognising things by eye, so it can miss a character the reviewer doesn't know.
+
 **Limits:** this can't detect copies that were redrawn by hand, sounds that were pitch-shifted, or assets taken from other games. The model check only catches box models built from Minecraft's shapes.
 
 ## Fixed
@@ -65,6 +67,12 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 | `awards`: `awards_mushroom_lover.png` | Nintendo's Mario | Redrawn as a basket of mushrooms by `utils/skingen/paintings.py` |
 | `mesecraft_bedrock`: texture | The README said "Copyright 2021 by StarNinjas, all rights reserved" | Redrawn by `utils/skingen/paintings.py` |
 | `menu/icon.png` and the mese crystal item | Looked like the Ethereum logo in yellow | Both now use Minetest Game's mese crystal by VanessaE (CC BY-SA 3.0) |
+| `awards`: `_Gimp/awards_mushroom_lover.xcf` | The GIMP source of the old Mario icon still shipped | Removed |
+| `mesecraft_mobs`: mooshroom | Minecraft's mob in name, look and behaviour: a red cow with mushrooms that becomes a cow when sheared | Removed with its textures. One already in a world becomes a cow |
+| `mobs_npc`: 14 villager, trader and Igor skins | Uploads from skin-sharing sites, named only by uploader (ruby32199, nuttmeg20, AmirDerAssassine, Frerin) with no license. Two used the "Derp" meme face | Redrawn by `utils/skingen/villagers.py` |
+| `mesecraft_television`: screen animation | Six of the eight frames were shrunken photos or film stills, and one read "OBEY" (They Live) | Redrawn by `utils/skingen/items.py` |
+| `mesecraft_soundscapes`: 21 `cave_scary`, 3 `cave_crumble`, `cave_dust_fall`, `drowning_gasp`, `scary_noise_10` | No author, source or license on record. The sound list also named a file that didn't exist | Replaced by 21 sounds synthesized by `utils/mobsounds/cave_sounds.py`; the unused `scary_noise_10` is removed |
+| Credit fixes (fourth pass) | Sound files tagged "Alecia Shepherd" were credited to other people or not at all | `slimes` (12 sounds), `thirsty` (4 fill sounds), `mob_horse` (17 sounds) and `mesecraft_toolranks` (level-up sound) now credit SnowSong, CC BY-SA 4.0 |
 | `menu/theme.ogg` and AI-made assets | The music wasn't credited; the AI credit was only in the README | Listed in `LICENSE-media.md` |
 | `mesecraft_mobs`: 20 mob models (salmon, cod, snapper, dolphin, turtle, cow, pig, sheep, chicken, rabbit, wolf, cat, polar bear, parrot, bat, spider, demon eye, snowman and both skeletons) | GPLv3 models by 22i that recreate Minecraft's mob shapes box by box. ContentDB staff have said that models copied by hand from Minecraft's would be infringement | Replaced with original models and textures built by `utils/models/animals.py`. This also replaces every Mineclonia mob texture and the earlier repaints. The new models were compared with Minecraft's mob geometry (texture layout, box sizes and positions) and the textures with Minecraft's; nothing matches |
 
@@ -75,11 +83,21 @@ MeseCraft was temporarily removed from ContentDB over copyright concerns. This d
 - Buckets share Minecraft's bucket outline because they are edits of Minetest Game's bucket by ElementW (CC BY-SA 3.0).
 - The two laurent recordings listed in `mesecraft_soundscapes` (now non-commercial on freesound) are in the "not used" notes; no files from them ship.
 - dfcaverns credits two freesound sounds that were deleted from freesound since; dfcaverns recorded them as CC0, which can't be withdrawn.
-- Mob textures for Mineclonia's mobs match Minecraft's layout because they are drawn for the same models; the textures themselves are Pixel Perfection's (CC BY-SA 4.0).
+
+## Reviewed and kept by the owner
+
+These were raised in the fourth pass. The project owner looked at them and decided to keep them. They are recorded here so the record is complete; they are not cleared.
+
+- `awards` icons that resemble known characters: `awards_banker.png` (a top-hatted banker like the Monopoly mascot), `awards_professional_lumberjack.png` (a fighter in a white gi and red headband like Street Fighter's Ryu), `awards_build_a_cave.png` (a caveman in an orange spotted outfit like Fred Flintstone), `awards_junglebaby.png` (a boy and a grey bear like Disney's Mowgli and Baloo) and `awards_a_cat_in_a_pop_tart.png` (Nyan Cat; the note in the mod is permission from a fan artist, not from Nyan Cat's owner). The icons are by Sirrobzeroone (CC BY-SA 3.0 and CC0).
+
+## Names from other works
+
+Names only, with no copied art found. Renaming items would turn blocks already placed in existing worlds into unknown nodes, so these wait for the owner's decision: "Mese Companion Cube" (Portal), the facehugger mob (Alien), `scifi_nodes` "Doom" blocks, the "Iron Man" mob, the reindeer named "Rudolph", `cloudlands` "Hallelujah Mountains Portal" (Avatar), and the award titles "Castorama" and "Saint-Maclou" (French store chains).
 
 ## Still open
 
-- `mobs_npc`: the igor skins come with TenPlus1's MIT-licensed mod, but it doesn't say who drew them. `mobs_igor3.png` carries the signature "h3L".
+- Credits that couldn't be confirmed from the files or their history: `emoji` (the README says GPLv3, the license file is LGPL 2.1, and the artist isn't named); `bees` ("CC BY-SA" with no version, and no credit for its sounds or model); `awards_got_generic.ogg`; `candles` (three textures marked "???" by its author); `helicopter` (blades "probably by Pavel_S"); `drinks` (two squish sounds are numbered differently from the credits); `thirsty` (the drink sounds name a freesound user but no license); `mtg_plus` `paper_dug` (tagged Ryan Brown); `parties` (music by Heshl, license not stated in the mod).
+- `mob_horse`: the horse sounds' tags say they were made for a Minecraft mod add-on of SnowSong. They are credited as SnowSong (CC BY-SA 4.0) on that basis.
 - `menu/theme.ogg`: the license comes from the file's tags. The composer's own release page hasn't been checked.
 
 Models in the other mods ship with those mods and are covered by their licenses. 22i's and Mineclonia's mob models, which recreate Minecraft's shapes, are no longer in the game.

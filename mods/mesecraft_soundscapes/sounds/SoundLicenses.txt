@@ -86,3 +86,6 @@ http://www.freesound.org/people/Benboncan/sounds/69761/ wind in hedge birds anim
 
 
 zero-project
+
+--Cave sounds (cave_scary_1 to cave_scary_16, cave_crumble_2, cave_crumble_10, cave_crumble_12, cave_dust_fall) and drowning_gasp:
+  original sounds for MeseCraft, synthesized by utils/mobsounds/cave_sounds.py. License: AGPLv3, like the rest of the game.

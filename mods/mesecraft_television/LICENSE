@@ -5,6 +5,10 @@
 └──────────────────────────────────────────────────────────────────────┘
 
 
+mesecraft_television_front_animated.png is original art for MeseCraft, drawn by
+utils/skingen/items.py and licensed AGPLv3 like the rest of the game. The side
+and back textures are the WTFPL ones credited above.
+
 Copyright (c) 1998, Regents of the University of California
 All rights reserved.
 Redistribution and use in source and binary forms, with or without

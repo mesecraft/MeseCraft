@@ -16,10 +16,11 @@ license, readme or credits files. This file covers what isn't inside a mod.
 Some code and assets were made with Claude Code, using Anthropic's Claude models. The assets
 are original art for MeseCraft (AGPLv3), drawn by scripts that ship with the game:
 
-- `utils/skingen/`: mob skins, holiday skins and costumes, Christmas items and paintings,
-  wall paintings, curtains, the bedrock texture and some small icons, plus repainted and
-  recoloured mob textures
+- `utils/skingen/`: mob skins, villager, trader and Igor skins, holiday skins and costumes,
+  Christmas items and paintings, wall paintings, curtains, the bedrock texture, the
+  television screen and some small icons, plus repainted and recoloured mob textures
 - `utils/models/`: the deer, clownfish and crocodile egg models and their textures
+- `utils/mobsounds/cave_sounds.py`: the cave sounds of `mesecraft_soundscapes`
 
 The radioactive gas textures and a few sound effects were also made this way. The affected
 mods' credits files name the individual files.
