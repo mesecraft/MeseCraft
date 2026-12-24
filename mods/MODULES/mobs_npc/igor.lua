@@ -24,7 +24,7 @@ mobs:register_mob("mobs_npc:igor", {
 	visual = "mesh",
 	mesh = "mobs_character.b3d",
 	textures = {
-		{"mobs_igor.png"}, -- skin by ruby32199
+		{"mobs_igor.png"},
 		{"mobs_igor2.png"},
 		{"mobs_igor3.png"},
 		{"mobs_igor4.png"},

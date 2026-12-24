@@ -26,10 +26,10 @@ mobs:register_mob("mobs_npc:npc", {
 	drawtype = "front",
 	textures = {
 		{"mobs_npc.png"},
-		{"mobs_npc2.png"}, -- female by nuttmeg20
+		{"mobs_npc2.png"},
 	},
 	child_texture = {
-		{"mobs_npc_baby.png"}, -- derpy baby by AmirDerAssassine
+		{"mobs_npc_baby.png"},
 	},
 	makes_footstep_sound = true,
 	sounds = {},

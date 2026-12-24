@@ -24,3 +24,10 @@ Copyright (C) 2019 "Piezo_"
 Creative Commons Attribution-ShareAlike 4.0 <https://creativecommons.org/licenses/by-sa/4.0/legalcode>
 
 Slimes inspired by TheManaWorld <themanaworld.org>
+
+
+Sounds
+------
+The twelve sounds/mobs_monster_slime_*.ogg files are from SnowSong by Alecia
+Shepherd (Sn0wShepherd), who is named in the files' tags, and are licensed
+CC BY-SA 4.0: https://opengameart.org/node/97974

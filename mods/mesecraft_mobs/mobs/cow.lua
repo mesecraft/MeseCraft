@@ -102,7 +102,6 @@ mobs:register_mob("mesecraft_mobs:cow", {
 			return
 		end
 	end,
-	follow = "farming:wheat",
 	view_range = 10,
 	fear_height = 2,
         on_replace = function(self, pos, oldnode, newnode)
@@ -141,7 +140,26 @@ mobs:register_mob("mesecraft_mobs:cow", {
 
 })
 -- Register Cow Spawn Parameters
-mobs:spawn_specific("mesecraft_mobs:cow", {"default:dirt", "default:dirt_with_grass", "ethereal:prairie_dirt", "ethereal:mushroom_dirt"}, {"air"}, 9, 15, 120, 5000, 4, 0, 200)
+mobs:spawn_specific("mesecraft_mobs:cow", {"default:dirt", "default:dirt_with_grass"}, {"air"}, 9, 15, 120, 5000, 4, 0, 200)
 
 -- Register Cow Spawn Egg
 mobs:register_egg("mesecraft_mobs:cow", "Cow Spawn Egg", "wool_brown.png", 1)
+
+-- The mushroom cow was removed because it copied a Minecraft mob. One that is
+-- still in a world becomes an ordinary cow when its map block loads, and keeps
+-- its owner, name tag and health. Its spawn egg becomes a cow egg.
+local kept = {"owner", "tamed", "protected", "nametag", "health", "child"}
+
+minetest.register_entity(":mesecraft_mobs:mooshroom", {
+	on_activate = function(self, staticdata)
+		local old = minetest.deserialize(staticdata) or {}
+		local new = {}
+		for _, field in ipairs(kept) do
+			new[field] = old[field]
+		end
+		minetest.add_entity(self.object:get_pos(), "mesecraft_mobs:cow", minetest.serialize(new))
+		self.object:remove()
+	end,
+})
+
+minetest.register_alias("mesecraft_mobs:mooshroom", "mesecraft_mobs:cow")

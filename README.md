@@ -57,9 +57,9 @@ Credits
 * MeseCraft players & community members.
 * The Luanti community
 * Minetest Modders
-* AI disclosure: some code and some generated assets were made with the help of Claude (Anthropic). The assets are drawn by the scripts in `utils/skingen/` and `utils/models/` (the deer, clownfish and crocodile egg models, mob skins, repainted and recoloured mob textures, holiday mob skins and costumes, Christmas items and paintings, curtain textures and other small icons), plus the radioactive gas textures and a few sound effects.
+* AI disclosure: some code and some generated assets were made with the help of Claude (Anthropic). The assets are drawn by the scripts in `utils/skingen/` and `utils/models/` (the deer, clownfish and crocodile egg models, mob skins, repainted and recoloured mob textures, holiday mob skins and costumes, Christmas items and paintings, wall paintings, the bedrock texture, curtain textures, the villager skins, the television screen and other small icons), plus the synthesized cave sounds (`utils/mobsounds/cave_sounds.py`), the radioactive gas textures and a few sound effects.
 
-See each mod's license and credits files for its authors and media sources. `docs/LICENSE-AUDIT.md` records the November 2026 copyright and license audit: how the media was checked, what was fixed, and what is still open.
+See `LICENSE-media.md` for the menu's media and the AI credits, and each mod's license and credits files for its authors and media sources. `docs/LICENSE-AUDIT.md` records the November 2026 copyright and license audit: how the media was checked, what was fixed, and what is still open.
 
 License
 --------------------------

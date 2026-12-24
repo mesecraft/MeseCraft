@@ -282,9 +282,8 @@ Mini Miner -- CC BY-SA 3.0
 	Iron Ore (default_mineral_iron.png) - Celeron55
 	Rest - Sirrobzeroone
 	
-Mushroom Lover -- CC BY-SA 3.0
-	Tree Wood (default_wood.png) - BlockMen
-	Rest - Sirrobzeroone
+Mushroom Lover -- AGPLv3
+	Original art for MeseCraft, drawn by utils/skingen/paintings.py
 
 Obsessed with Obsidian -- CC BY-SA 3.0
 	Grass texture (default_grass.png) - Paramat
