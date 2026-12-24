@@ -1,5 +1,5 @@
 -- Licensed under CC0.
--- Painting textures from Stunt Rally <https://code.google.com/p/vdrift-ogre/>, licensed under CC0.
+-- Painting textures are original art for MeseCraft (AGPLv3), drawn by utils/skingen/paintings.py.
 
 local paintings = {}
 paintings.dyes = {

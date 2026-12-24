@@ -3,9 +3,10 @@
 --################### SHEEP
 --###################
 
--- Wool on, and shorn (the wool texture replaced by a transparent one).
-local WOOLLY = {"mesecraft_mobs_sheep_fur.png", "mesecraft_mobs_sheep.png"}
-local SHORN = {"transparent_pixel.png", "mesecraft_mobs_sheep.png"}
+-- The model has a wool coat over a bare body. The shorn texture leaves the
+-- coat transparent.
+local WOOLLY = {"mesecraft_mobs_sheep.png"}
+local SHORN = {"mesecraft_mobs_sheep_shorn.png"}
 
 -- Register the mob with the API.
 mobs:register_mob("mesecraft_mobs:sheep", {
@@ -14,10 +15,8 @@ mobs:register_mob("mesecraft_mobs:sheep", {
 	hp_max = 8,
 	collisionbox = {-0.45, -0.01, -0.45, 0.45, 1.29, 0.45},
 	visual = "mesh",
-	-- Mineclonia's sheep model: the first texture is the wool, the second the
-	-- body. A shorn sheep swaps the wool for a transparent texture.
-	visual_size = {x=1.07, y=1.07},
-	mesh = "mesecraft_mobs_sheep.b3d",
+	visual_size = {x = 1, y = 1},
+	mesh = "mesecraft_mobs_sheep.b3d", -- built by utils/models/animals.py
 	textures = {WOOLLY},
 	gotten_texture = SHORN,
 	makes_footstep_sound = true,
@@ -37,10 +36,9 @@ mobs:register_mob("mesecraft_mobs:sheep", {
 		distance = 16,
 	},
 	animation = {
-		speed_normal = 25,		speed_run = 50,
-		stand_start = 40,		stand_end = 80,
-		walk_start = 0,		walk_end = 40,
-		run_start = 0,		run_end = 40,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
 	},
 	follow = "farming:wheat",
 	view_range = 12,

@@ -1,5 +1,5 @@
-paintings by Calinou.
+paintings by Calinou, modified for MeseCraft.
 
-License, from the header of init.lua:
-- Code: CC0
-- Painting textures: from Stunt Rally (https://code.google.com/p/vdrift-ogre/), CC0
+- Code: CC0 (from the header of init.lua)
+- Painting textures: original art for MeseCraft, drawn by utils/skingen/paintings.py.
+  AGPLv3, the same as the game; see LICENSE.txt in the game folder.

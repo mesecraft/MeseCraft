@@ -18,3 +18,7 @@ and then set original_description to your tools name.
 
 ### This is a fork
 Yep, this is a simplified version of toolranks with lesser dependencies.
+
+## Sound
+`sounds/mesecraft_toolranks_levelup.ogg` is from SnowSong by Alecia Shepherd
+(Sn0wShepherd), CC BY-SA 4.0: https://opengameart.org/node/97974

@@ -1,9 +1,6 @@
 --###################
 --################### DOLPHIN
 --###################
--- originally from mc_mobs
---dolphin tail moves up and down 0 to 80
---dolphin tail moves up and down also body moves up and down 100 to 180
 
 mobs:register_mob("mesecraft_mobs:dolphin", {
 	type = "animal",
@@ -18,14 +15,14 @@ mobs:register_mob("mesecraft_mobs:dolphin", {
 	armor = 75,
 	collisionbox = {-0.35, -0.01, -0.35, 0.35, 1, 0.35},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_dolphin.b3d",
+	mesh = "mesecraft_mobs_dolphin.b3d", -- built by utils/models/animals.py
 	textures = {
 		{"mesecraft_mobs_dolphin.png"},
 	},
         drops = {
                {name = "mesecraft_mobs:cod_raw", chance = 1, min = 0, max = 4},
         },
-	visual_size = {x=3, y=3},
+	visual_size = {x = 1, y = 1},
 	walk_velocity = 0.6,
 	run_velocity = 2,
 	jump = false,
@@ -38,15 +35,9 @@ mobs:register_mob("mesecraft_mobs:dolphin", {
 	lava_damage = 10,
 	light_damage = 0,
 	animation = {
-	        stand_speed = 25,
-	        walk_speed = 25,
-		run_speed = 50,
-		stand_start = 0,
-	        stand_end = 0,
-		walk_start = 0,
-	        walk_end = 80,
-		run_start = 100,
-	        run_end = 180,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 30,
+		run_start = 140, run_end = 160, run_speed = 40,
 	},
 })
 -- Register spawning conditions. -- prefers warmer waters

@@ -67,8 +67,10 @@ IDENTITY = (1, 0, 0, 0)
 
 
 class Bone:
-    def __init__(self, name, pivot, parent=None):
-        self.name, self.pivot, self.parent = name, pivot, parent
+    """A joint. `rest` turns everything on the bone in every animation, so boxes
+    can sit at an angle (a sloping tail, a spider's leg). Motion adds to it."""
+    def __init__(self, name, pivot, parent=None, rest=IDENTITY):
+        self.name, self.pivot, self.parent, self.rest = name, pivot, parent, rest
         self.motion = {}  # animation name -> function(t in 0..1) -> quaternion
 
 
@@ -111,8 +113,8 @@ class Model:
         self.tex_size = tex_size
         self.bones, self.boxes, self.anims = [], [], []
 
-    def bone(self, name, pivot, parent=None):
-        b = Bone(name, pivot, parent)
+    def bone(self, name, pivot, parent=None, rest=IDENTITY):
+        b = Bone(name, pivot, parent, rest)
         self.bones.append(b)
         return b
 
@@ -196,9 +198,12 @@ class Model:
                     move = bone.motion.get(name)
                     for f in range(start, end + 1):
                         q = move((f - start) / (end - start)) if move else IDENTITY
+                        w, x, y, z = qmul(bone.rest, q)
                         # .b3d frames count from 1; the engine subtracts 1 on
                         # loading, so Lua sees the frame numbers used here.
-                        keys += struct.pack("<i4f", f + 1, *q)
+                        # The engine turns bones the opposite way round from
+                        # rot(), so write each rotation reversed.
+                        keys += struct.pack("<i4f", f + 1, w, -x, -y, -z)
                 inner += chunk(b"KEYS", struct.pack("<i", 4) + keys)
             for child in self.bones:
                 if child.parent is bone:

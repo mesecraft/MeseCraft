@@ -1,10 +1,5 @@
 -- MeseCraft's changes to Minetest Game, applied with overrides so mods/MTG stays identical to upstream.
 
--- MeseCraft's mese crystal art.
-minetest.override_item("default:mese_crystal", {
-	inventory_image = "mesecraft_overrides_mese_crystal.png",
-})
-
 -- Spawning: MTG places players at the predicted ground level before the area is generated,
 -- and structures added afterwards (volcanoes, mostly) can bury that spot. Once the area has
 -- loaded, lift a buried player to the first open space above.

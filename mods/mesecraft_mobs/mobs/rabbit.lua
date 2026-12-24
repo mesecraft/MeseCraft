@@ -7,7 +7,7 @@ mobs:register_mob("mesecraft_mobs:rabbit",{
 	hp_max = 3,
 	collisionbox = {-0.2, -0.01, -0.2, 0.2, 0.49, 0.2},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_rabbit.b3d",
+	mesh = "mesecraft_mobs_rabbit.b3d", -- built by utils/models/animals.py
 	textures = {
         {"mesecraft_mobs_rabbit_brown.png"},
         {"mesecraft_mobs_rabbit_gold.png"},
@@ -17,7 +17,7 @@ mobs:register_mob("mesecraft_mobs:rabbit",{
         {"mesecraft_mobs_rabbit_black.png"},
 	{"mesecraft_mobs_rabbit_toast.png"},
 	},
-	visual_size = {x=1.5, y=1.5},
+	visual_size = {x = 0.5, y = 0.5},
 	sounds = {
 	random = "mesecraft_mobs_rabbit_random",
 	jump = "mesecraft_mobs_rabbit_jump",
@@ -40,10 +40,9 @@ mobs:register_mob("mesecraft_mobs:rabbit",{
 	light_damage = 0,
 	fear_height = 4,
 	animation = {
-		speed_normal = 25,		speed_run = 50,
-		stand_start = 0,		stand_end = 0,
-		walk_start = 0,		walk_end = 20,
-		run_start = 0,		run_end = 20,
+		stand_start = 0, stand_end = 80, stand_speed = 20,
+		walk_start = 90, walk_end = 130, walk_speed = 40,
+		run_start = 140, run_end = 160, run_speed = 50,
 	},
 	-- Follow (yellow) dangelions, carrots
 	follow = {"default:apple","farming:carrot"},

@@ -6,4 +6,4 @@ Technical Stuff:
  -The top layers are not totally flat, but rather more randomized
  -The bedrock is NOT movable by pistons if you have mesecons_mvps on
 Code: CC0. Credit to Wuzzy and jp for the orginal code.
-Textures: Copyright 2021 by StarNinjas, all rights reserved.
+Texture: original art for MeseCraft (AGPLv3), drawn by utils/skingen/paintings.py.

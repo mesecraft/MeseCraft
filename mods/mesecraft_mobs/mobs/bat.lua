@@ -8,11 +8,11 @@ mobs:register_mob("mesecraft_mobs:bat", {
 	armor = 200,
 	collisionbox = {-0.25, -0.01, -0.25, 0.25, 0.89, 0.25},
 	visual = "mesh",
-	mesh = "mesecraft_mobs_bat.b3d",
+	mesh = "mesecraft_mobs_bat.b3d", -- built by utils/models/animals.py
 	textures = {
 		{"mesecraft_mobs_bat.png"},
 	},
-	visual_size = {x=1, y=1},
+	visual_size = {x = 0.5, y = 0.5},
 	sounds = {
 		random = "mesecraft_mobs_bat_random", 
 		attack = "mesecraft_mobs_bat_attack",
@@ -27,10 +27,9 @@ mobs:register_mob("mesecraft_mobs:bat", {
 	stand_chance = 10,
 	-- TODO: Hang upside down
 	animation = {
-		walk_speed = 80, stand_speed = 80, run_speed = 80,
-		stand_start = 0,		stand_end = 40,
-		walk_start = 0,		walk_end = 40,
-		run_start = 0,		run_end = 40,
+		stand_start = 0, stand_end = 80, stand_speed = 60,
+		walk_start = 90, walk_end = 130, walk_speed = 40,
+		run_start = 140, run_end = 160, run_speed = 40,
 	},
 
 	water_damage = 1,
